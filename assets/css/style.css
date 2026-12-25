@@ -644,3 +644,9 @@ a.contact-value:hover { color: var(--accent); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* Project screenshots */
+.feature-media{margin:0;border-bottom:1px solid var(--line, rgba(127,127,127,.25));background:#fff}
+.feature-media img{display:block;width:100%;height:auto;max-height:300px;object-fit:cover;object-position:top left}
+.feature-media figcaption{font-size:var(--fs-xs, 12px);padding:8px 16px;opacity:.75;background:var(--surface, transparent)}
+.resume-dl{margin-bottom:var(--s-5, 24px)}
