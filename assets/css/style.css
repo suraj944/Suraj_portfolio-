@@ -773,3 +773,4 @@ code { background: rgba(120, 140, 255, 0.12); color: #cfe7ff; }
 .resume-btn{margin-left:0;display:inline-flex;align-items:center;gap:8px;text-decoration:none;white-space:nowrap}
 .resume-btn:hover{text-decoration:none}
 @media (max-width:479px){.resume-btn{padding:10px 14px;font-size:var(--fs-sm)}}
+.profile-sub{font-size:var(--fs-xs);color:var(--text-3);margin-top:2px}
