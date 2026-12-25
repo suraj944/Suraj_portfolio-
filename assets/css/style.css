@@ -764,3 +764,6 @@ code { background: rgba(120, 140, 255, 0.12); color: #cfe7ff; }
 .sn-grid img{display:block;width:100%;height:240px;object-fit:cover;object-position:center top;max-height:none}
 @media (max-width:640px){.sn-grid{grid-template-columns:1fr}.sn-grid img{height:auto}}
 .sn-grid a:first-child img{object-position:left top}
+/* smaller SN screenshots */
+.sn-grid img{height:150px}
+@media (max-width:640px){.sn-grid{grid-template-columns:1fr 1fr}.sn-grid img{height:110px}}
