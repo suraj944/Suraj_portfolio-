@@ -767,3 +767,9 @@ code { background: rgba(120, 140, 255, 0.12); color: #cfe7ff; }
 /* smaller SN screenshots */
 .sn-grid img{height:150px}
 @media (max-width:640px){.sn-grid{grid-template-columns:1fr 1fr}.sn-grid img{height:110px}}
+
+/* resume download button in header */
+.page-header--action{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.resume-btn{margin-left:0;display:inline-flex;align-items:center;gap:8px;text-decoration:none;white-space:nowrap}
+.resume-btn:hover{text-decoration:none}
+@media (max-width:479px){.resume-btn{padding:10px 14px;font-size:var(--fs-sm)}}
