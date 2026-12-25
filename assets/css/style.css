@@ -650,3 +650,111 @@ a.contact-value:hover { color: var(--accent); }
 .feature-media img{display:block;width:100%;height:auto;max-height:300px;object-fit:cover;object-position:top left}
 .feature-media figcaption{font-size:var(--fs-xs, 12px);padding:8px 16px;opacity:.75;background:var(--surface, transparent)}
 .resume-dl{margin-bottom:var(--s-5, 24px)}
+
+/* =========================================================
+   Futuristic theme (dark, neon, glass)
+   ========================================================= */
+:root, :root:root {
+  --bg: #04050d;
+  --surface: rgba(13, 17, 40, 0.62);
+  --surface-2: rgba(120, 140, 255, 0.08);
+  --border: rgba(130, 150, 255, 0.18);
+  --text: #e9ecff;
+  --text-2: #aab2d6;
+  --text-3: #8b93bd;
+  --accent: #22d3ee;
+  --accent-strong: #67e8f9;
+  --accent-soft: rgba(34, 211, 238, 0.12);
+  --on-accent: #04101a;
+  --success: #4ade80;
+  --success-soft: rgba(74, 222, 128, 0.12);
+  --danger: #ff8a73;
+  --danger-soft: rgba(255, 90, 60, 0.12);
+  --shadow: 0 0 0 1px rgba(130, 150, 255, 0.06), 0 10px 30px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 18px 50px rgba(34, 211, 238, 0.12);
+  --ring: 0 0 0 3px rgba(34, 211, 238, 0.35);
+  --neon: linear-gradient(92deg, #4f6bff, #8b5cf6 55%, #22d3ee);
+  color-scheme: dark;
+}
+html { background: #04050d; }
+body {
+  background:
+    radial-gradient(900px 600px at 85% -10%, rgba(168, 85, 247, 0.18), transparent 60%),
+    radial-gradient(800px 600px at -10% 20%, rgba(34, 211, 238, 0.12), transparent 60%),
+    linear-gradient(rgba(120, 140, 255, 0.05) 1px, transparent 1px) 0 0 / 44px 44px,
+    linear-gradient(90deg, rgba(120, 140, 255, 0.05) 1px, transparent 1px) 0 0 / 44px 44px,
+    #04050d;
+  background-attachment: fixed;
+  color: var(--text);
+}
+::selection { background: rgba(34, 211, 238, 0.35); }
+
+/* glass panels */
+.sidebar, .card, .tabs-list {
+  backdrop-filter: blur(12px) saturate(140%);
+  -webkit-backdrop-filter: blur(12px) saturate(140%);
+}
+.sidebar, .card, .tabs-list { background: var(--surface); border-color: var(--border); }
+.card:hover, .service:hover, .feature:hover {
+  border-color: rgba(34, 211, 238, 0.5);
+  box-shadow: 0 0 0 1px rgba(34, 211, 238, 0.22), 0 18px 50px rgba(34, 211, 238, 0.12);
+}
+
+/* headings with gradient */
+.page-title, .profile-name {
+  background: linear-gradient(92deg, #ffffff 0%, #c7d0ff 40%, #22d3ee 75%, #a855f7 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.page-title::after { background: var(--neon); box-shadow: 0 0 12px rgba(34, 211, 238, 0.6); }
+.section-title { color: #f1f3ff; }
+.profile-role { color: var(--accent); }
+
+/* avatar glow */
+.profile-avatar {
+  background: rgba(13, 17, 40, 0.8);
+  box-shadow: 0 0 0 2px rgba(34, 211, 238, 0.55), 0 0 30px rgba(139, 92, 246, 0.45);
+}
+
+/* tabs */
+.tab { color: var(--text-2); }
+.tab:hover { background: rgba(120, 140, 255, 0.1); color: #fff; }
+.tab[aria-current="page"] { background: var(--neon); color: #fff; box-shadow: 0 0 18px rgba(91, 124, 255, 0.5); }
+
+/* icons */
+.section-icon, .service-icon, .project-icon, .contact-icon {
+  background: linear-gradient(135deg, rgba(91, 124, 255, 0.22), rgba(168, 85, 247, 0.22));
+  color: #bfe9ff;
+  box-shadow: 0 0 16px rgba(91, 124, 255, 0.3);
+}
+
+/* chips, tags */
+.chip { background: rgba(120, 140, 255, 0.08); border-color: var(--border); color: #d5dbff; }
+.tag { background: rgba(34, 211, 238, 0.12); color: var(--accent); }
+
+/* timeline */
+.timeline-date { color: var(--accent); }
+.timeline-item::before { box-shadow: 0 0 10px rgba(34, 211, 238, 0.6); }
+
+/* skill meters */
+.meter { background: rgba(120, 140, 255, 0.12); }
+.meter span { background: var(--neon); box-shadow: 0 0 12px rgba(34, 211, 238, 0.5); }
+
+/* links & buttons */
+a { color: var(--accent); }
+.btn-primary { background: var(--neon); color: #fff; border: 0; box-shadow: 0 0 22px rgba(91, 124, 255, 0.45); }
+.btn-primary:hover { background: var(--neon); box-shadow: 0 0 32px rgba(34, 211, 238, 0.55); }
+.project-links a, .resume-dl a { color: var(--accent); }
+
+/* form fields */
+input, textarea, select {
+  background: rgba(4, 6, 18, 0.7) !important;
+  color: var(--text) !important;
+  border-color: var(--border) !important;
+}
+input:focus, textarea:focus, select:focus { border-color: var(--accent) !important; box-shadow: var(--ring) !important; }
+
+/* project screenshots */
+.feature-media { background: #0b0e22; border-color: var(--border); }
+.feature-media figcaption { background: rgba(4, 6, 18, 0.6); color: var(--text-3); }
+code { background: rgba(120, 140, 255, 0.12); color: #cfe7ff; }
+.map iframe { filter: grayscale(1) invert(0.9) contrast(0.9) hue-rotate(180deg); border-color: var(--border); }
