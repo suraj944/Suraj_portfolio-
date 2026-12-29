@@ -61,34 +61,21 @@ document.querySelectorAll('[data-slides]').forEach((box) => {
   setInterval(() => { if (!paused && !document.hidden) go(i + 1); }, 3000);
 });
 
-/* Contact form: send in-page, fall back to a normal form post */
+/* Contact form: open WhatsApp with the message ready to send */
 (function () {
   const form = document.querySelector('form.form');
   if (!form) return;
   const status = form.querySelector('.form-status');
-  const btn = form.querySelector('button[type="submit"]');
-  if (new URLSearchParams(location.search).get('sent') === '1') {
-    status.className = 'form-status ok';
-    status.textContent = 'Thank you! Your message has been sent. I\'ll reply by email soon.';
-    history.replaceState(null, '', location.pathname + '#contact');
-  }
-  let fallback = false;
-  form.addEventListener('submit', async (e) => {
-    if (fallback) return; // let the browser post the form normally
+  form.addEventListener('submit', (e) => {
     e.preventDefault();
     if (form._honey && form._honey.value) return;
-    btn.disabled = true; btn.textContent = 'Sending…'; status.className = 'form-status'; status.textContent = '';
-    try {
-      const ctl = new AbortController(); setTimeout(() => ctl.abort(), 5000);
-      const res = await fetch(form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form), signal: ctl.signal });
-      const data = await res.json().catch(() => ({}));
-      if (!res.ok || String(data.success) !== 'true') throw new Error(data.message || 'Failed');
-      form.reset(); status.className = 'form-status ok'; status.textContent = 'Thank you! Your message has been sent. I\'ll reply by email soon.';
-      btn.disabled = false; btn.textContent = 'Send message';
-    } catch (err) {
-      // In-page sending failed: send the normal way instead
-      fallback = true; btn.textContent = 'Sending…';
-      HTMLFormElement.prototype.submit.call(form);
-    }
+    const name = form.name.value.trim(), email = form.email.value.trim(), msg = form.message.value.trim();
+    const text = 'Hi Suraj, I came from your portfolio.\n\nName: ' + name + '\nEmail: ' + email + '\n\n' + msg;
+    const url = 'https://wa.me/917433866286?text=' + encodeURIComponent(text);
+    const w = window.open(url, '_blank', 'noopener');
+    if (!w) location.href = url;
+    status.className = 'form-status ok';
+    status.textContent = 'Opening WhatsApp… just press Send there.';
+    form.reset();
   });
 })();
