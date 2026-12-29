@@ -79,7 +79,7 @@ document.querySelectorAll('[data-slides]').forEach((box) => {
     if (form._honey && form._honey.value) return;
     btn.disabled = true; btn.textContent = 'Sending…'; status.className = 'form-status'; status.textContent = '';
     try {
-      const ctl = new AbortController(); setTimeout(() => ctl.abort(), 12000);
+      const ctl = new AbortController(); setTimeout(() => ctl.abort(), 5000);
       const res = await fetch(form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form), signal: ctl.signal });
       const data = await res.json().catch(() => ({}));
       if (!res.ok || String(data.success) !== 'true') throw new Error(data.message || 'Failed');
