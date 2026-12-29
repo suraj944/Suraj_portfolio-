@@ -42,9 +42,9 @@ h1,h2,h3{font-family:var(--head);line-height:1.15;margin:0;color:var(--ink)}
 .role{font-family:var(--head);font-size:clamp(24px,3vw,36px);font-weight:700;color:var(--slate2);margin:10px 0 18px;text-shadow:0 2px 0 #fff,0 10px 30px rgba(47,58,82,.18)}
 .hero p.lead{font-size:clamp(17px,1.6vw,19px);color:var(--ink2);max-width:540px;margin:0 0 28px}
 .hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
-.hero-art{position:relative;min-height:460px;display:grid;place-items:center start}
-.hero-art>.avatar-slot{width:62%;justify-self:start}
-.hero-art>.avatar-slot img{width:auto;max-height:520px}
+.hero-art{position:relative;min-height:460px;display:flex;align-items:center;justify-content:center;gap:28px}
+.hero-art>.avatar-slot{flex:0 1 auto;min-width:0}
+.hero-art>.avatar-slot img{width:auto;max-width:100%;max-height:500px}
 .avatar-slot{position:relative;display:grid;place-items:center}
 .avatar-slot .halo{position:absolute;inset:8% 6%;border-radius:50%;background:radial-gradient(circle at 50% 40%,#ffffff 0%,rgba(255,255,255,.4) 45%,transparent 70%)}
 .avatar-slot img{position:relative;width:min(100%,420px);height:auto;filter:drop-shadow(0 30px 40px rgba(30,40,70,.22))}
@@ -53,13 +53,13 @@ h1,h2,h3{font-family:var(--head);line-height:1.15;margin:0;color:var(--ink)}
 .grow .avatar-slot img{width:auto;max-height:300px}
 .work-head{align-items:flex-end;position:relative}
 .work-head .work-avatar{width:auto;height:200px;margin:-40px 10px -8px 0;filter:drop-shadow(0 18px 22px rgba(30,40,70,.18))}
-.statcard{position:absolute;right:0;top:50%;transform:translateY(-50%);width:min(290px,70%);background:rgba(255,255,255,.62);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:2px solid rgba(255,255,255,.9);border-radius:18px;padding:18px 20px;box-shadow:var(--shadow)}
+.statcard{position:relative;flex:0 0 290px;width:290px;background:rgba(255,255,255,.62);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:2px solid rgba(255,255,255,.9);border-radius:18px;padding:18px 20px;box-shadow:var(--shadow)}
 .statcard dl{margin:0}
 .statcard div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 0}
 .statcard div+div{border-top:1px solid rgba(20,24,38,.07)}
 .statcard dt{color:var(--mut);font-size:14px}
 .statcard dd{margin:0;font-family:var(--head);font-weight:700;font-size:20px;color:var(--slate)}
-.statcard .avail dd{font-family:var(--font);font-size:14px;color:var(--ok);display:flex;align-items:center;gap:7px}
+.statcard .avail dd{font-family:var(--font);font-size:14px;white-space:nowrap;color:var(--ok);display:flex;align-items:center;gap:7px}
 .statcard .avail dd::before{content:"";width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.2)}
 
 /* sections */
@@ -190,7 +190,7 @@ footer a{color:#dfe5ff}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.btn,.svc,.work,.tool{transition:none}}
 
 /* responsive */
-@media(max-width:1080px){.tools{grid-template-columns:repeat(3,minmax(0,1fr))}.works,.grid3,.edu{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1080px){.hero-art{flex-direction:column;gap:16px}.hero-art>.avatar-slot img{max-height:380px}.statcard{flex:none;width:100%;max-width:340px}.tools{grid-template-columns:repeat(3,minmax(0,1fr))}.works,.grid3,.edu{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:980px){
   .menu{display:none;position:absolute;top:70px;left:0;right:0;flex-direction:column;background:#fff;padding:10px 20px 18px;border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
   .menu.open{display:flex}
@@ -204,7 +204,7 @@ footer a{color:#dfe5ff}
   .hero-art>.avatar-slot{width:100%;min-height:0}
   .hero-art>.avatar-slot img{max-height:360px}
   .avatar-slot img.tall{max-height:360px}
-  .statcard{position:relative;transform:none;top:auto;right:auto;width:100%;margin-top:-30px}
+  .statcard{flex:none;width:100%;max-width:420px;margin:16px auto 0}
   .job{grid-template-columns:1fr;gap:6px}
   .contact-side{min-height:300px;order:-1}
 }
