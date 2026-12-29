@@ -62,23 +62,28 @@ document.querySelectorAll('[data-slides]').forEach((box) => {
 });
 
 /* Contact form: opens WhatsApp with the message ready to send.
-   The form itself posts to WhatsApp, so it works even without JavaScript;
-   the script only adds the name and email to the message. */
+   The form itself goes to WhatsApp, so no popup blocker can stop it.
+   The script only adds the name and email to the message. */
 (function () {
   const form = document.getElementById('wa-form');
   if (!form) return;
   const status = form.querySelector('.form-status');
   const msg = document.getElementById('f-msg');
-  form.addEventListener('submit', () => {
+  const build = () => {
     const name = document.getElementById('f-name').value.trim();
     const email = document.getElementById('f-email').value.trim();
-    const text = 'Hi Suraj, I came from your portfolio.\n\nName: ' + name + '\nEmail: ' + email + '\n\n' + msg.value.trim();
+    return 'Hi Suraj, I came from your portfolio.\n\nName: ' + name + (email ? '\nEmail: ' + email : '') + '\n\n' + msg.value.trim();
+  };
+  form.addEventListener('input', () => { status.textContent = ''; status.className = 'form-status'; });
+  form.addEventListener('submit', () => {
+    const text = build();
     let hidden = form.querySelector('input[name="text"]');
     if (!hidden) { hidden = document.createElement('input'); hidden.type = 'hidden'; form.appendChild(hidden); }
     hidden.name = 'text'; hidden.value = text;
     msg.removeAttribute('name');
+    setTimeout(() => { msg.name = 'text'; hidden.remove(); }, 0);
+    const url = 'https://api.whatsapp.com/send?phone=917433866286&text=' + encodeURIComponent(text);
     status.className = 'form-status ok';
-    status.textContent = 'Opening WhatsApp… just press Send there.';
-    setTimeout(() => { form.reset(); msg.name = 'text'; hidden.remove(); }, 500);
+    status.innerHTML = 'WhatsApp opened in a new tab. Press Send there. Didn\'t open? <a href="' + url + '" target="_blank" rel="noopener">Tap here</a>.';
   });
 })();
