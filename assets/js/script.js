@@ -72,8 +72,8 @@ document.querySelectorAll('[data-slides]').forEach((box) => {
     const name = form.name.value.trim(), email = form.email.value.trim(), msg = form.message.value.trim();
     const text = 'Hi Suraj, I came from your portfolio.\n\nName: ' + name + '\nEmail: ' + email + '\n\n' + msg;
     const url = 'https://wa.me/917433866286?text=' + encodeURIComponent(text);
-    const w = window.open(url, '_blank', 'noopener');
-    if (!w) location.href = url;
+    const w = window.open(url, '_blank');
+    if (w) { try { w.opener = null; } catch (x) {} } else { location.href = url; }
     status.className = 'form-status ok';
     status.textContent = 'Opening WhatsApp… just press Send there.';
     form.reset();
