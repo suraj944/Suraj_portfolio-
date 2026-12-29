@@ -1,885 +1,276 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Suraj Singh – Senior Data Analyst | MIS Automation, Dashboards &amp; CRMs</title>
-  <meta name="description" content="Suraj Singh, Senior Data Analyst in Thane, India. Automated MIS reporting, dashboards, custom CRMs and AI automation with Excel, Power BI, Python and SQL.">
-  <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#04050d" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#04050d" media="(prefers-color-scheme: dark)">
-
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Suraj Singh – Senior Data Analyst">
-  <meta property="og:description" content="Reporting, dashboards, data analysis and automation with Excel, Power BI, Python and SQL.">
-  <meta property="og:image" content="./assets/images/my-avatar.png">
-
-  <link rel="icon" href="./assets/images/logo.ico" type="image/x-icon">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="./assets/css/style.css?v=8">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suraj Singh · Senior Data Analyst & Automation Specialist</title>
+<meta name="description" content="Suraj Singh, Senior Data Analyst in Thane, India. MIS reporting, dashboards, data automation, custom CRMs and AI automation.">
+<link rel="icon" href="./assets/images/logo.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assets/css/style.css?v=9">
 </head>
-
 <body>
-
-  <!-- Icon sprite: one inline set so the page needs no icon library -->
-  <svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
-    <defs>
-      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></symbol>
-      <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18h3"/></symbol>
-      <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
-      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></symbol>
-      <symbol id="i-code" viewBox="0 0 24 24"><path d="m8.5 7-5 5 5 5M15.5 7l5 5-5 5"/></symbol>
-      <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
-      <symbol id="i-report" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
-      <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></symbol>
-      <symbol id="i-dashboard" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="9" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="5" rx="1.5"/><rect x="13.5" y="11.5" width="7" height="9" rx="1.5"/><rect x="3.5" y="15.5" width="7" height="5" rx="1.5"/></symbol>
-      <symbol id="i-auto" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-14.3 4.9M4 12A8 8 0 0 1 18.3 7.1"/><path d="M18.5 3v4.3h-4.3M5.5 21v-4.3h4.3"/></symbol>
-      <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3 12.5h18"/></symbol>
-      <symbol id="i-cap" viewBox="0 0 24 24"><path d="m2.5 9 9.5-4.5L21.5 9 12 13.5Z"/><path d="M6.5 11v4.5c0 1.4 2.5 3 5.5 3s5.5-1.6 5.5-3V11M21.5 9v5"/></symbol>
-      <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 10.5 13.5M21 3l-6.5 18-4-7.5-7.5-4Z"/></symbol>
-      <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.3 2.7 2.7L16 9.7"/></symbol>
-      <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3.5 7.5A2 2 0 0 1 5.5 5.5h4l2 2.5h7a2 2 0 0 1 2 2v7.5a2 2 0 0 1-2 2h-13a2 2 0 0 1-2-2Z"/></symbol>
-      <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9Z"/></symbol>
-      <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></symbol>
-      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M4.5 19.5h15"/></symbol>
-      <symbol id="i-table" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M3.5 14.5h17M9.5 9.5v10"/></symbol>
-      <symbol id="i-pie" viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 1 0 8.5 8.5H12Z"/><path d="M15 3.8A8.5 8.5 0 0 1 20.2 9H15Z"/></symbol>
-      <symbol id="i-pen" viewBox="0 0 24 24"><path d="m14.5 5.5 4 4L8 20H4v-4Z"/><path d="m12.5 7.5 4 4M3.5 20.5h17"/></symbol>
-      <symbol id="i-record" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="12.5" rx="2"/><path d="M8 20.5h8M12 17v3.5"/><circle cx="12" cy="10.75" r="2.5"/></symbol>
-      <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.5v.01"/></symbol>
-    </defs>
-  </svg>
-
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <div class="layout">
-
-    <!-- ===================== SIDEBAR ===================== -->
-    <aside class="sidebar" aria-label="Profile">
-
-      <div class="profile">
-        <img class="profile-avatar" src="./assets/images/my-avatar.png" alt="Portrait of Suraj Singh" width="96" height="94">
-
-        <div class="profile-text">
-          <h1 class="profile-name">Suraj Singh</h1>
-          <p class="profile-role">Senior Data Analyst</p>
-        </div>
-
-        <button class="contacts-toggle" type="button" aria-expanded="false" aria-controls="contacts" data-contacts-toggle>
-          <span>Contact details</span>
-          <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg>
-        </button>
-      </div>
-
-      <div class="contacts" id="contacts" data-contacts>
-        <ul class="contact-list">
-          <li class="contact-item">
-            <span class="contact-icon" aria-hidden="true"><svg class="icon"><use href="#i-mail"/></svg></span>
-            <div class="contact-body">
-              <p class="contact-label">Email</p>
-              <a class="contact-value" href="mailto:surajsingh511921@gmail.com">surajsingh511921@gmail.com</a>
-            </div>
-          </li>
-          <li class="contact-item">
-            <span class="contact-icon" aria-hidden="true"><svg class="icon"><use href="#i-phone"/></svg></span>
-            <div class="contact-body">
-              <p class="contact-label">Phone</p>
-              <a class="contact-value" href="tel:+917433866286">+91&nbsp;74338&nbsp;66286</a>
-            </div>
-          </li>
-          <li class="contact-item">
-            <span class="contact-icon" aria-hidden="true"><svg class="icon"><use href="#i-pin"/></svg></span>
-            <div class="contact-body">
-              <p class="contact-label">Location</p>
-              <address class="contact-value">Thane, Maharashtra, India</address>
-            </div>
-          </li>
-        </ul>
-
-        <a class="profile-link" href="https://github.com/suraj944" target="_blank" rel="noopener">
-          <svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>
-          <span>GitHub · suraj944</span>
-        </a>
-      </div>
-
-    </aside>
-
-    <!-- ===================== MAIN ===================== -->
-    <div class="main">
-
-      <nav class="tabs" aria-label="Sections">
-        <ul class="tabs-list">
-          <li><a class="tab" href="#about" data-tab="about" aria-current="page">About</a></li>
-          <li><a class="tab" href="#resume" data-tab="resume">Resume</a></li>
-          <li><a class="tab" href="#projects" data-tab="projects">Projects</a></li>
-          <li><a class="tab" href="#contact" data-tab="contact">Contact</a></li>
-        </ul>
-      </nav>
-
-      <main id="main" tabindex="-1">
-
-        <!-- ---------- ABOUT ---------- -->
-        <section class="page is-active" id="about" data-page="about" aria-labelledby="about-title">
-          <header class="page-header">
-            <h2 class="page-title" id="about-title">About me</h2>
-          </header>
-
-          <div class="prose">
-            <p>
-              Senior Data Analyst with nearly 4 years of experience building automated reporting systems, MIS
-              dashboards and custom CRMs, from small businesses to Pan-India operations for TATA Capital. I've led MIS
-              teams of 40 and 80+ people and I turn manual, spreadsheet-heavy work into systems that run by themselves.
-            </p>
-            <p>
-              I'm a Data Analyst and MIS professional who turns data into actionable insights. I help businesses run
-              better through reliable reporting, dashboard development, data automation and business intelligence.
-            </p>
-          </div>
-
-          <h3 class="section-title">What I do</h3>
-
-          <ul class="card-grid">
-            <li class="card service">
-              <span class="service-icon" aria-hidden="true"><svg class="icon"><use href="#i-report"/></svg></span>
-              <div>
-                <h4 class="card-title">MIS Reporting</h4>
-                <p class="card-text">Comprehensive reports and dashboards that drive business insight.</p>
-              </div>
-            </li>
-            <li class="card service">
-              <span class="service-icon" aria-hidden="true"><svg class="icon"><use href="#i-chart"/></svg></span>
-              <div>
-                <h4 class="card-title">Data Analysis</h4>
-                <p class="card-text">Analysing complex datasets to extract meaningful insights and support decisions.</p>
-              </div>
-            </li>
-            <li class="card service">
-              <span class="service-icon" aria-hidden="true"><svg class="icon"><use href="#i-dashboard"/></svg></span>
-              <div>
-                <h4 class="card-title">Dashboard Development</h4>
-                <p class="card-text">Interactive dashboards for clear, at-a-glance data visualisation.</p>
-              </div>
-            </li>
-            <li class="card service">
-              <span class="service-icon" aria-hidden="true"><svg class="icon"><use href="#i-auto"/></svg></span>
-              <div>
-                <h4 class="card-title">Data Automation</h4>
-                <p class="card-text">Automating repetitive reporting with Excel VBA, Python, SQL and data-processing tools for speed and accuracy.</p>
-              </div>
-            </li>
-            <li class="card service">
-              <span class="service-icon" aria-hidden="true"><svg class="icon"><use href="#i-table"/></svg></span>
-              <div>
-                <h4 class="card-title">CRMs &amp; Websites</h4>
-                <p class="card-text">Custom CRMs for leads, staff and attendance, plus business websites with lead-capture forms.</p>
-              </div>
-            </li>
-            <li class="card service">
-              <span class="service-icon" aria-hidden="true"><svg class="icon"><use href="#i-star"/></svg></span>
-              <div>
-                <h4 class="card-title">AI Automation</h4>
-                <p class="card-text">AI chatbots, document reading into sheets, instant lead follow-ups and AI report summaries.</p>
-              </div>
-            </li>
-          </ul>
-
-          <h3 class="section-title" id="tools-title">Tools I work with</h3>
-          <ul class="chips" aria-labelledby="tools-title">
-            <li class="chip">Advanced Excel</li>
-            <li class="chip">Excel VBA</li>
-            <li class="chip">Power BI</li>
-            <li class="chip">Python</li>
-            <li class="chip">SQL</li>
-            <li class="chip">Web scraping</li>
-            <li class="chip">Google Apps Script</li>
-            <li class="chip">JavaScript</li>
-            <li class="chip">Power Query</li>
-            <li class="chip">Tableau</li>
-            <li class="chip">Selenium</li>
-            <li class="chip">BeautifulSoup</li>
-          </ul>
-
-          <h3 class="section-title">What I bring to your project</h3>
-          <ul class="card-grid">
-            <li class="card service">
-              <span class="service-icon" aria-hidden="true"><svg class="icon"><use href="#i-folder"/></svg></span>
-              <div>
-                <h4 class="card-title">End-to-end delivery</h4>
-                <p class="card-text">Requirement gathering, data design, automation, dashboards, deployment and support.</p>
-              </div>
-            </li>
-            <li class="card service">
-              <span class="service-icon" aria-hidden="true"><svg class="icon"><use href="#i-chart"/></svg></span>
-              <div>
-                <h4 class="card-title">Proven at scale</h4>
-                <p class="card-text">From a 5-person office to multi-region, high-volume enterprise reporting.</p>
-              </div>
-            </li>
-            <li class="card service">
-              <span class="service-icon" aria-hidden="true"><svg class="icon"><use href="#i-star"/></svg></span>
-              <div>
-                <h4 class="card-title">Business-first thinking</h4>
-                <p class="card-text">Every report and feature tied to saving time, cutting errors or growing revenue.</p>
-              </div>
-            </li>
-            <li class="card service">
-              <span class="service-icon" aria-hidden="true"><svg class="icon"><use href="#i-auto"/></svg></span>
-              <div>
-                <h4 class="card-title">Zero human intervention</h4>
-                <p class="card-text">Systems that collect data, build fully formatted reports and deliver them on schedule by themselves.</p>
-              </div>
-            </li>
-          </ul>
-
-          <h3 class="section-title">Reporting automation &amp; data analytics</h3>
-          <p class="lead">I can automate any type of business report, for any size of company. Whatever your data source and whatever format your management needs, I build the system once, and it runs on its own.</p>
-          <ul class="card-grid">
-            <li class="card service">
-              <span class="service-icon" aria-hidden="true"><svg class="icon"><use href="#i-report"/></svg></span>
-              <div>
-                <h4 class="card-title">Small businesses &amp; startups</h4>
-                <p class="card-text">Simple dashboards, daily sales, lead and attendance reports, and auto-emailed summaries.</p>
-              </div>
-            </li>
-            <li class="card service">
-              <span class="service-icon" aria-hidden="true"><svg class="icon"><use href="#i-table"/></svg></span>
-              <div>
-                <h4 class="card-title">Growing SMEs</h4>
-                <p class="card-text">Department-wise MIS, branch and staff performance reports, and target vs achievement tracking.</p>
-              </div>
-            </li>
-            <li class="card service">
-              <span class="service-icon" aria-hidden="true"><svg class="icon"><use href="#i-dashboard"/></svg></span>
-              <div>
-                <h4 class="card-title">Mid-size &amp; large companies</h4>
-                <p class="card-text">Multi-region consolidated MIS, management dashboards, hourly and daily leadership reports, and high-volume data automation.</p>
-              </div>
-            </li>
-            <li class="card service">
-              <span class="service-icon" aria-hidden="true"><svg class="icon"><use href="#i-pie"/></svg></span>
-              <div>
-                <h4 class="card-title">Professional formatting, built in</h4>
-                <p class="card-text">Company branding, clean tables with totals and ₹ / % / date formats, conditional formatting, charts, and output in Excel, PDF, Google Sheets or email.</p>
-              </div>
-            </li>
-          </ul>
-
-          <h3 class="section-title" id="reports-title">Reports I automate</h3>
-          <ul class="card-grid">
-            <li class="card service">
-              <span class="service-icon" aria-hidden="true"><svg class="icon"><use href="#i-report"/></svg></span>
-              <div>
-                <h4 class="card-title">Finance &amp; lending</h4>
-                <p class="card-text">STP, EOD, screening, disbursement, BOT, collections and financial summaries.</p>
-              </div>
-            </li>
-            <li class="card service">
-              <span class="service-icon" aria-hidden="true"><svg class="icon"><use href="#i-calendar"/></svg></span>
-              <div>
-                <h4 class="card-title">HR &amp; attendance</h4>
-                <p class="card-text">Attendance, leave, productivity and payroll-ready summaries.</p>
-              </div>
-            </li>
-            <li class="card service">
-              <span class="service-icon" aria-hidden="true"><svg class="icon"><use href="#i-folder"/></svg></span>
-              <div>
-                <h4 class="card-title">Operations &amp; inventory</h4>
-                <p class="card-text">Inventory, stock movement, appointment logs and operational reports.</p>
-              </div>
-            </li>
-            <li class="card service">
-              <span class="service-icon" aria-hidden="true"><svg class="icon"><use href="#i-chart"/></svg></span>
-              <div>
-                <h4 class="card-title">Sales, leads &amp; management MIS</h4>
-                <p class="card-text">Lead funnel, conversion, follow-up and target reports, plus daily, weekly and monthly KPI packs for owners and leadership.</p>
-              </div>
-            </li>
-          </ul>
-
-          <h3 class="section-title">Why clients work with me</h3>
-          <ul class="card-grid">
-            <li class="card service">
-              <span class="service-icon" aria-hidden="true"><svg class="icon"><use href="#i-auto"/></svg></span>
-              <div>
-                <h4 class="card-title">Automation mindset</h4>
-                <p class="card-text">If a task repeats, I automate it, so your team focuses on the business, not paperwork.</p>
-              </div>
-            </li>
-            <li class="card service">
-              <span class="service-icon" aria-hidden="true"><svg class="icon"><use href="#i-briefcase"/></svg></span>
-              <div>
-                <h4 class="card-title">Enterprise experience, freelance flexibility</h4>
-                <p class="card-text">Big-company reporting standards at a small-business budget.</p>
-              </div>
-            </li>
-            <li class="card service">
-              <span class="service-icon" aria-hidden="true"><svg class="icon"><use href="#i-star"/></svg></span>
-              <div>
-                <h4 class="card-title">Reliable delivery</h4>
-                <p class="card-text">Clear milestones, regular updates and working demos at every stage.</p>
-              </div>
-            </li>
-            <li class="card service">
-              <span class="service-icon" aria-hidden="true"><svg class="icon"><use href="#i-send"/></svg></span>
-              <div>
-                <h4 class="card-title">Long-term partner</h4>
-                <p class="card-text">Post-launch support, fixes and upgrades as your business grows.</p>
-              </div>
-            </li>
-          </ul>
-
-          <h3 class="section-title" id="services-title">Services I offer</h3>
-          <ul class="chips" aria-labelledby="services-title">
-            <li class="chip">Reporting automation &amp; MIS</li>
-            <li class="chip">Report formatting &amp; design</li>
-            <li class="chip">Power BI, Tableau &amp; Excel dashboards</li>
-            <li class="chip">Custom CRMs: leads, attendance, HR, clients</li>
-            <li class="chip">Data scraping &amp; cleaning</li>
-            <li class="chip">Workflow automation &amp; alerts</li>
-            <li class="chip">Websites</li>
-            <li class="chip">AI automation</li>
-          </ul>
-        </section>
-
-        <!-- ---------- RESUME ---------- -->
-        <section class="page" id="resume" data-page="resume" aria-labelledby="resume-title" hidden>
-          <header class="page-header page-header--action">
-            <h2 class="page-title" id="resume-title">Resume</h2>
-            <a class="btn btn-primary resume-btn" href="./assets/Suraj_Singh_Resume.pdf" target="_blank" rel="noopener" download>
-              <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Download resume
-            </a>
-          </header>
-
-          <div class="timeline-block">
-            <h3 class="section-title with-icon">
-              <span class="section-icon" aria-hidden="true"><svg class="icon"><use href="#i-briefcase"/></svg></span>
-              Experience <span class="muted">· nearly 4 years</span>
-            </h3>
-
-            <ol class="timeline">
-              <li class="timeline-item">
-                <p class="timeline-date">Jan 2026 – Present <span class="tag">Freelance</span></p>
-                <h4 class="timeline-title">Freelance Data Automation &amp; MIS Specialist</h4>
-                <ul class="timeline-points">
-                  <li>Built a website, staff CRM, team attendance tracker and fully automated reporting system for SN Financial Services.</li>
-                  <li>Built a recurring task automation system for Allo Innoware in Google Sheets and Apps Script, with SLA-based email escalation.</li>
-                  <li>Automated inventory, appointment, attendance and financial reports using Excel, VBA and Python.</li>
-                  <li>Developed web scraping tools for Amazon and other platforms, cutting manual data entry by over 90%.</li>
-                  <li>Designed Power BI and Excel dashboards for clients to monitor KPIs.</li>
-                  <li>Delivered data cleaning and transformation with Python (Pandas) and Excel for analysis-ready datasets.</li>
-                  <li>Built secure, optimised website components covering frontend design and backend data handling.</li>
-                </ul>
-              </li>
-              <li class="timeline-item">
-                <p class="timeline-date">Jun 2026 – Present <span class="tag">Current</span></p>
-                <h4 class="timeline-title">Data Analyst <span class="at">· Chauhan Enterprise</span></h4>
-                <ul class="timeline-points">
-                  <li>Leading the MIS function and managing a team of 80+ employees across multiple reporting functions.</li>
-                  <li>Automating daily, weekly and monthly MIS reports using Advanced Excel, VBA, SQL and Python.</li>
-                  <li>Designing dashboards and KPI reports for senior management covering attendance, productivity, inventory, finance and operations.</li>
-                  <li>Coordinating with departments to ensure timely, validated business data and documented processes.</li>
-                </ul>
-              </li>
-              <li class="timeline-item">
-                <p class="timeline-date">Jun 2024 – Jun 2025</p>
-                <h4 class="timeline-title">Senior MIS Analyst &amp; Developer <span class="at">· Elite Brand Hub, Reay Road, Mumbai</span></h4>
-                <ul class="timeline-points">
-                  <li>Managed and supervised an MIS team of 20 members, allocating work and ensuring on-time report delivery.</li>
-                  <li>Automated inventory, attendance, daily financial (DF), appointment tracking and financial summary reports using VBA, Python and Advanced Excel.</li>
-                  <li>Built automated dashboards for business monitoring and management reporting.</li>
-                  <li>Owned end-to-end reporting, from data collection to presentation; supported website development and web application security.</li>
-                </ul>
-              </li>
-              <li class="timeline-item">
-                <p class="timeline-date">Jun 2022 – Mar 2024</p>
-                <h4 class="timeline-title">MIS Executive <span class="at">· Conneqt Business Solutions Ltd., Thane</span></h4>
-                <ul class="timeline-points">
-                  <li>Managed Pan-India TATA Capital MIS operations across South, North, East and West regions.</li>
-                  <li>Led and coordinated an MIS team of 40 members.</li>
-                  <li>Prepared STP, EOD, screening, disbursement, BOT and operational reports for large datasets with high accuracy.</li>
-                  <li>Built automated hourly disbursement reports, giving leadership near real-time visibility and improving reporting efficiency.</li>
-                </ul>
-              </li>
-            </ol>
-          </div>
-
-          <div class="timeline-block">
-            <h3 class="section-title with-icon">
-              <span class="section-icon" aria-hidden="true"><svg class="icon"><use href="#i-cap"/></svg></span>
-              Education
-            </h3>
-
-            <ol class="timeline">
-              <li class="timeline-item">
-                <p class="timeline-date">2020 – 2023</p>
-                <h4 class="timeline-title">Bachelor of Computer Applications (BCA) <span class="at">· Sahyog College, Thane</span></h4>
-                <p class="timeline-text">
-                  A strong foundation in programming, database management, software development and information
-                  systems, building the analytical and technical skills behind my reporting, automation and business
-                  intelligence work.
-                </p>
-              </li>
-            </ol>
-          </div>
-
-          <div class="timeline-block">
-            <h3 class="section-title with-icon">
-              <span class="section-icon" aria-hidden="true"><svg class="icon"><use href="#i-star"/></svg></span>
-              Certifications
-            </h3>
-            <ol class="timeline">
-              <li class="timeline-item">
-                <p class="timeline-date">Jul 2024</p>
-                <h4 class="timeline-title">eLearnSecurity Junior Penetration Tester (eJPTv2)</h4>
-              </li>
-              <li class="timeline-item">
-                <p class="timeline-date">Jun 2024</p>
-                <h4 class="timeline-title">Certified Jr Penetration Tester <span class="at">· TryHackMe</span></h4>
-              </li>
-              <li class="timeline-item">
-                <p class="timeline-date">May 2023</p>
-                <h4 class="timeline-title">Certified Offensive Security <span class="at">· TryHackMe</span></h4>
-              </li>
-            </ol>
-          </div>
-
-          <h3 class="section-title" id="lang-title">Languages</h3>
-          <ul class="chips" aria-labelledby="lang-title">
-            <li class="chip">English</li>
-            <li class="chip">Hindi</li>
-            <li class="chip">Marathi</li>
-          </ul>
-
-          <h3 class="section-title">Skills</h3>
-          <ul class="card skills">
-            <li class="skill">
-              <div class="skill-head"><span id="sk1">Advanced Excel</span><data value="90">90%</data></div>
-              <div class="meter" role="meter" aria-labelledby="sk1" aria-valuemin="0" aria-valuemax="100" aria-valuenow="90"><span style="--v: 90%"></span></div>
-            </li>
-            <li class="skill">
-              <div class="skill-head"><span id="sk2">Python &amp; SQL</span><data value="85">85%</data></div>
-              <div class="meter" role="meter" aria-labelledby="sk2" aria-valuemin="0" aria-valuemax="100" aria-valuenow="85"><span style="--v: 85%"></span></div>
-            </li>
-            <li class="skill">
-              <div class="skill-head"><span id="sk3">Power BI</span><data value="80">80%</data></div>
-              <div class="meter" role="meter" aria-labelledby="sk3" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80"><span style="--v: 80%"></span></div>
-            </li>
-            <li class="skill">
-              <div class="skill-head"><span id="sk4">Data Analysis &amp; Automation</span><data value="80">80%</data></div>
-              <div class="meter" role="meter" aria-labelledby="sk4" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80"><span style="--v: 80%"></span></div>
-            </li>
-            <li class="skill">
-              <div class="skill-head"><span id="sk5">CRM &amp; Web Development</span><data value="80">80%</data></div>
-              <div class="meter" role="meter" aria-labelledby="sk5" aria-valuemin="0" aria-valuemax="100" aria-valuenow="80"><span style="--v: 80%"></span></div>
-            </li>
-            <li class="skill">
-              <div class="skill-head"><span id="sk6">Web Application Security</span><data value="75">75%</data></div>
-              <div class="meter" role="meter" aria-labelledby="sk6" aria-valuemin="0" aria-valuemax="100" aria-valuenow="75"><span style="--v: 75%"></span></div>
-            </li>
-          </ul>
-        </section>
-
-        <!-- ---------- PROJECTS ---------- -->
-        <section class="page" id="projects" data-page="projects" aria-labelledby="projects-title" hidden>
-          <header class="page-header">
-            <h2 class="page-title" id="projects-title">Projects</h2>
-          </header>
-
-          <h3 class="section-title section-title--first">Featured</h3>
-
-          <div class="feature-list">
-
-          <article class="card feature" aria-labelledby="sn-title">
-            <figure class="feature-media sn-shots">
-              <div class="sn-grid">
-                <a href="https://snfinancialservices.com/" target="_blank" rel="noopener"><img src="./assets/images/projects/sn-website.jpg" alt="Screenshot of the SN Financial Services website homepage" loading="lazy" width="1440" height="841"></a>
-                <a href="https://snfinancialservices.com/crm/" target="_blank" rel="noopener"><img src="./assets/images/projects/sn-crm-login.jpg" alt="Screenshot of the SN Financial Services Calling CRM login screen" loading="lazy" width="880" height="633"></a>
-              </div>
-              <figcaption>Live screenshots: the client website and the staff Calling CRM with secure name and PIN login</figcaption>
-            </figure>
-            <div class="feature-body">
-              <div class="project-head">
-                <span class="project-icon" aria-hidden="true"><svg class="icon"><use href="#i-star"/></svg></span>
-                <h4 class="project-title" id="sn-title">SN Financial Services: Website, Staff CRM &amp; Automated Reporting</h4>
-              </div>
-              <p class="project-desc">
-                A live client project for a loan advisory firm in Thane that handles home loans, loan against property,
-                business and personal loans across multiple banks and NBFCs.
-              </p>
-              <ul class="feature-points">
-                <li>Client-facing website with service pages, a lender list, a four-step loan process and an interactive EMI calculator</li>
-                <li>Lead-capture flows: a customer callback form and a partner application form for referral agents</li>
-                <li>Back-office staff CRM to manage leads, client files and follow-ups from enquiry to disbursement</li>
-                <li>Team attendance tracker and a complete automated reporting system: reports are generated and delivered with no human interaction</li>
-              </ul>
-              <p class="project-desc"><strong>Impact:</strong> enquiries flow straight into the CRM and reports build themselves, saving staff hours every week and reducing missed follow-ups.</p>
-              <ul class="chips">
-                <li class="chip">Website</li>
-                <li class="chip">CRM</li>
-                <li class="chip">Report automation</li>
-                <li class="chip">Google Sheets</li>
-              </ul>
-              <div class="project-links">
-                <a href="https://snfinancialservices.com/" target="_blank" rel="noopener">
-                  <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>Visit the live website
-                </a>
-                <a href="https://snfinancialservices.com/crm/" target="_blank" rel="noopener">
-                  <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>Staff CRM <span class="muted">(login required)</span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <article class="card feature" aria-labelledby="attcrm-title">
-            <div class="feature-body">
-              <div class="project-head">
-                <span class="project-icon" aria-hidden="true"><svg class="icon"><use href="#i-calendar"/></svg></span>
-                <h4 class="project-title" id="attcrm-title">Team Attendance CRM</h4>
-              </div>
-              <p class="project-desc">A team attendance CRM that tracks attendance for whole teams in one place.</p>
-              <ul class="feature-points">
-                <li>Check-in/check-out, leaves, late marks and working hours for every team</li>
-                <li>Team-wise and manager-wise views: each team leader sees their own team's attendance, while management sees every team at once</li>
-                <li>Automated team attendance reports (daily, weekly and monthly), generated and shared with team leaders and HR without anyone compiling them</li>
-                <li>Team productivity and absenteeism summaries, with conditional formatting that highlights absentees and late comers</li>
-                <li>Exportable PDF/Excel reports ready for payroll; proven with teams of 80+ employees</li>
-              </ul>
-              <p class="project-desc"><strong>Impact:</strong> replaced manual registers and team-by-team spreadsheet consolidation with accurate, on-time attendance data for every team, every month.</p>
-              <ul class="chips">
-                <li class="chip">CRM</li>
-                <li class="chip">Attendance</li>
-                <li class="chip">Automated reports</li>
-                <li class="chip">Excel / PDF export</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="card feature" aria-labelledby="scrape-title">
-            <div class="feature-body">
-              <div class="project-head">
-                <span class="project-icon" aria-hidden="true"><svg class="icon"><use href="#i-code"/></svg></span>
-                <h4 class="project-title" id="scrape-title">E-commerce Data Scraping &amp; Automation</h4>
-              </div>
-              <p class="project-desc">Custom Python tools that extract product and pricing data from Amazon and other platforms into client-ready Excel and CSV formats.</p>
-              <ul class="feature-points">
-                <li>Automated extraction of product names, prices and listings with BeautifulSoup and Selenium</li>
-                <li>Data cleaning and transformation with Python (Pandas) for analysis-ready datasets</li>
-              </ul>
-              <p class="project-desc"><strong>Impact:</strong> cut manual data entry by over 90%.</p>
-              <ul class="chips">
-                <li class="chip">Python</li>
-                <li class="chip">BeautifulSoup</li>
-                <li class="chip">Selenium</li>
-                <li class="chip">Pandas</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="card feature" aria-labelledby="tata-title">
-            <div class="feature-body">
-              <div class="project-head">
-                <span class="project-icon" aria-hidden="true"><svg class="icon"><use href="#i-chart"/></svg></span>
-                <h4 class="project-title" id="tata-title">Pan-India Hourly Disbursement Reporting (TATA Capital)</h4>
-              </div>
-              <p class="project-desc">Automated hourly disbursement reports across four regions for one of India's leading NBFCs.</p>
-              <ul class="feature-points">
-                <li>Consolidated data from South, North, East and West regions into one hourly report</li>
-                <li>Built alongside STP, EOD, screening and BOT reporting, managed with a 40-member MIS team</li>
-              </ul>
-              <p class="project-desc"><strong>Impact:</strong> leadership moved from end-of-day numbers to hourly visibility.</p>
-              <ul class="chips">
-                <li class="chip">Excel</li>
-                <li class="chip">VBA</li>
-                <li class="chip">MIS reporting</li>
-                <li class="chip">Automation</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="card feature" aria-labelledby="screencast-title">
-            <div class="feature-body">
-              <div class="project-head">
-                <span class="project-icon" aria-hidden="true"><svg class="icon"><use href="#i-record"/></svg></span>
-                <h4 class="project-title" id="screencast-title">ScreenCast Pro: Full HD Screen Recorder</h4>
-              </div>
-
-              <p class="project-desc">
-                A professional screen recorder for Windows that records your screen, any window or your webcam
-                in Full HD (up to 4K / 60 fps) with system audio and microphone, and ships with a proper setup wizard.
-              </p>
-
-              <ul class="feature-points">
-                <li>Records the entire screen or any window at 720p, 1080p, 1440p or 4K, as MP4 (H.264), WebM or MKV, with quality presets or a custom bitrate</li>
-                <li>System audio and microphone mixed live, with level meters, a mic test and noise suppression; webcam overlay drawn into the video or as a floating bubble</li>
-                <li>System-wide hotkeys (<code>Alt+Shift+R</code> to start/stop), pause/resume, countdown, auto-stop timer and a tray icon menu</li>
-                <li>Saves to a folder you choose <i>while</i> recording, so nothing is lost if the PC crashes; interrupted recordings are recovered on the next launch</li>
-                <li>Validates settings, file names, folder permissions and free disk space; installer with shortcuts, upgrade-in-place and a clean uninstaller</li>
-              </ul>
-
-              <ul class="chips">
-                <li class="chip">JavaScript</li>
-                <li class="chip">Electron</li>
-                <li class="chip">MediaRecorder API</li>
-                <li class="chip">Web Audio</li>
-                <li class="chip">NSIS</li>
-                <li class="chip">Windows</li>
-              </ul>
-
-              <div class="project-links">
-                <a href="https://github.com/suraj944/ScreenCast-Pro/releases/latest/download/ScreenCast-Pro-Setup-1.0.0.exe">
-                  <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Download for Windows <span class="muted">(installer, 107 MB)</span>
-                </a>
-                <a href="./assets/projects/screencast/screen-recorder.html" target="_blank" rel="noopener">
-                  <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>Try it in your browser
-                </a>
-                <a href="https://github.com/suraj944/ScreenCast-Pro" target="_blank" rel="noopener">
-                  <svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>Source code
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <article class="card feature" aria-labelledby="screendraw-title">
-            <div class="feature-body">
-              <div class="project-head">
-                <span class="project-icon" aria-hidden="true"><svg class="icon"><use href="#i-pen"/></svg></span>
-                <h4 class="project-title" id="screendraw-title">ScreenDraw: Draw on Screen &amp; Screenshot Tool</h4>
-              </div>
-
-              <p class="project-desc">
-                A small Windows app that lets you draw anywhere on the screen, on top of any app, video or slide,
-                and save a screenshot with your drawings in one click. No installation needed.
-              </p>
-
-              <ul class="feature-points">
-                <li>Pen, highlighter, line, arrow, box, circle, text and eraser tools, with 8 colours, 8 pen sizes and undo/redo</li>
-                <li>Full-screen screenshot or snip an area; images are saved to <code>Pictures\ScreenDraw</code> and copied to the clipboard</li>
-                <li>Drawing on/off mode, so you can keep using the PC while your drawings stay on screen</li>
-                <li>Floating toolbar, a full menu (right-click or tray icon) and global shortcuts such as <code>Ctrl+Alt+S</code></li>
-                <li>Works on multiple monitors and high-DPI screens; runs on Windows 10 and 11</li>
-              </ul>
-
-              <ul class="chips">
-                <li class="chip">C#</li>
-                <li class="chip">WinForms</li>
-                <li class="chip">Win32 API</li>
-                <li class="chip">Windows</li>
-              </ul>
-
-              <div class="project-links">
-                <a href="./assets/projects/screendraw/ScreenDraw.zip" download>
-                  <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Download for Windows <span class="muted">(.zip, 69 KB)</span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <article class="card feature" aria-labelledby="tasks-title">
-            <figure class="feature-media">
-              <img src="./assets/images/projects/tasks-dashboard.jpg" alt="Screenshot of the manager dashboard with overdue tasks and escalations" loading="lazy" width="1250" height="480">
-              <figcaption>Live manager dashboard: overdue tasks, alerts and leadership escalations</figcaption>
-            </figure>
-            <div class="feature-body">
-              <div class="project-head">
-                <span class="project-icon" aria-hidden="true"><svg class="icon"><use href="#i-auto"/></svg></span>
-                <h4 class="project-title" id="tasks-title">Recurring Task Automation System</h4>
-              </div>
-
-              <p class="project-desc">
-                A working proof of concept for Allo Innoware that tracks recurring team tasks, collects completions
-                from employees and escalates anything that slips, built entirely in Google Sheets with Apps Script.
-              </p>
-
-              <ul class="feature-points">
-                <li>Recurring tasks on daily to 30-day cycles; the next due date recalculates automatically the moment a task is completed</li>
-                <li>Employees update a single cell: a ticket ID for portal tasks, or <code>DONE</code> for daily tasks, validated by the script so a ticket task can't be closed with DONE</li>
-                <li>Live manager dashboard of every overdue and due-today task, with an acknowledgement checkbox per task</li>
-                <li>Daily automated emails: a same-day alert to the manager, then escalation to leadership after 24 hours without acknowledgement or 72 hours unresolved, each sent only once</li>
-                <li>All timings set in an SLA settings tab, every event written to an audit log, and sheet protection so employees can only edit their own input cells</li>
-              </ul>
-
-              <ul class="chips">
-                <li class="chip">Google Sheets</li>
-                <li class="chip">Apps Script</li>
-                <li class="chip">QUERY</li>
-                <li class="chip">Email automation</li>
-              </ul>
-
-              <div class="project-links">
-                <a href="https://docs.google.com/spreadsheets/d/17BFN8pJVk5_DCmDaLReqRPeHNGCqUe9eaZAt9MIA4Ck/edit?usp=sharing" target="_blank" rel="noopener">
-                  <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>Open in Google Sheets
-                </a>
-                <a href="./assets/projects/tasks/Allo_Innoware_POC.docx" download>
-                  <svg class="icon" aria-hidden="true"><use href="#i-report"/></svg>Project report <span class="muted">(Word, 624 KB)</span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <article class="card feature" aria-labelledby="sales-title">
-
-            <figure class="feature-media">
-              <img src="./assets/images/projects/sales-dashboard.jpg" alt="Screenshot of the executive sales dashboard" loading="lazy" width="1250" height="480">
-              <figcaption>Executive dashboard with filters, KPI cards and category, region and monthly breakdowns</figcaption>
-            </figure>
-            <div class="feature-body">
-              <div class="project-head">
-                <span class="project-icon" aria-hidden="true"><svg class="icon"><use href="#i-dashboard"/></svg></span>
-                <h4 class="project-title" id="sales-title">Advanced Sales Analytics Dashboard</h4>
-              </div>
-
-              <p class="project-desc">
-                An executive sales dashboard built on 2,400 orders from January 2024 to December 2025, across five
-                regions, five product categories and four sales channels.
-              </p>
-
-              <ul class="feature-points">
-                <li>Five dropdown filters (region, category, year, channel and order status) drive the KPI cards with <code>SUMIFS</code> and <code>COUNTIFS</code></li>
-                <li>KPIs for total sales, total profit, orders, average order value and profit margin</li>
-                <li>Sales broken down by category, by region and month by month over 24 months</li>
-                <li>Cancellation analysis showing the ten most-cancelled products</li>
-              </ul>
-
-              <ul class="chips">
-                <li class="chip">Excel</li>
-                <li class="chip">SUMIFS / COUNTIFS</li>
-                <li class="chip">Data validation</li>
-                <li class="chip">Charts</li>
-              </ul>
-
-              <div class="project-links">
-                <a href="./assets/projects/sales/Advanced_Sales_Analytics_Dashboard.xlsx" download>
-                  <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Download workbook <span class="muted">(.xlsx, 327 KB)</span>
-                </a>
-                <a href="./assets/projects/sales/Advanced_Sales_Analytics_User_Manual.pdf" target="_blank" rel="noopener">
-                  <svg class="icon" aria-hidden="true"><use href="#i-report"/></svg>User manual <span class="muted">(PDF, 749 KB)</span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <article class="card feature" aria-labelledby="finance-title">
-
-            <figure class="feature-media">
-              <img src="./assets/images/projects/finance-dashboard.jpg" alt="Screenshot of the finance sales dashboard with pivot charts" loading="lazy" width="1235" height="763">
-              <figcaption>Finance dashboard from the workbook: sales by ₹200 ticket-size buckets, overall vs average sales by product, and daily trends</figcaption>
-            </figure>
-            <div class="feature-body">
-              <div class="project-head">
-                <span class="project-icon" aria-hidden="true"><svg class="icon"><use href="#i-pie"/></svg></span>
-                <h4 class="project-title" id="finance-title">Finance Sales Dashboard</h4>
-              </div>
-
-              <p class="project-desc">
-                A pivot-based sales analysis of 794 orders for six products across four regions (June to September 2022),
-                built around seven business questions on trends, ticket sizes, products and regions.
-              </p>
-
-              <ul class="feature-points">
-                <li>Daily overall and average sales trends to spot peaks and the late-July slowdown</li>
-                <li>Sales value and order count by ticket size: about 73% of sales value comes from orders of ₹500–900</li>
-                <li>Product comparison of total vs average sales, flagging the two underperforming products</li>
-                <li>Region slicer to filter the pivot charts</li>
-              </ul>
-
-              <ul class="chips">
-                <li class="chip">Excel</li>
-                <li class="chip">Pivot tables</li>
-                <li class="chip">Pivot charts</li>
-                <li class="chip">Slicers</li>
-              </ul>
-
-              <div class="project-links">
-                <a href="./assets/projects/finance/Finance_Report.xlsx" download>
-                  <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Download workbook <span class="muted">(.xlsx, 126 KB)</span>
-                </a>
-              </div>
-            </div>
-          </article>
-
-
-
-          </div>
-
-          <h3 class="section-title">On GitHub</h3>
-          <p class="lead">Loaded live from
-            <a href="https://github.com/suraj944" target="_blank" rel="noopener">github.com/suraj944</a>, so new repositories appear here automatically.</p>
-
-          <div class="filters" role="group" aria-label="Filter projects by language" data-project-filters hidden></div>
-
-          <div class="projects-status" role="status" aria-live="polite" data-projects-status></div>
-
-          <ul class="project-grid" data-projects aria-busy="true">
-            <li class="card project is-skeleton" aria-hidden="true"><span></span><span></span><span></span></li>
-            <li class="card project is-skeleton" aria-hidden="true"><span></span><span></span><span></span></li>
-            <li class="card project is-skeleton" aria-hidden="true"><span></span><span></span><span></span></li>
-            <li class="card project is-skeleton" aria-hidden="true"><span></span><span></span><span></span></li>
-          </ul>
-        </section>
-
-        <!-- ---------- CONTACT ---------- -->
-        <section class="page" id="contact" data-page="contact" aria-labelledby="contact-title" hidden>
-          <header class="page-header">
-            <h2 class="page-title" id="contact-title">Contact</h2>
-          </header>
-
-          <p class="lead">Have a reporting, dashboard or automation project in mind? Send a message and I'll get back to you by email.</p>
-
-          <form class="form" action="https://formsubmit.co/surajsingh511921@gmail.com" method="POST" novalidate data-form>
-            <input type="hidden" name="_subject" value="New message from your portfolio">
-            <input type="hidden" name="_captcha" value="false">
-            <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-
-            <div class="form-row">
-              <div class="field">
-                <label for="f-name">Full name</label>
-                <input id="f-name" name="name" type="text" autocomplete="name" required maxlength="100" aria-describedby="f-name-err">
-                <p class="field-error" id="f-name-err" aria-live="polite"></p>
-              </div>
-              <div class="field">
-                <label for="f-email">Email address</label>
-                <input id="f-email" name="email" type="email" autocomplete="email" required maxlength="150" aria-describedby="f-email-err">
-                <p class="field-error" id="f-email-err" aria-live="polite"></p>
-              </div>
-            </div>
-
-            <div class="field">
-              <label for="f-message">Message</label>
-              <textarea id="f-message" name="message" rows="5" required minlength="10" maxlength="3000" aria-describedby="f-message-err"></textarea>
-              <p class="field-error" id="f-message-err" aria-live="polite"></p>
-            </div>
-
-            <div class="form-footer">
-              <div class="form-status" role="status" aria-live="polite" data-form-status></div>
-              <button class="btn btn-primary" type="submit" data-form-btn>
-                <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg>
-                <span data-form-btn-label>Send message</span>
-              </button>
-            </div>
-          </form>
-
-          <figure class="map">
-            <iframe title="Map of Thane, Maharashtra, India"
-              src="https://www.google.com/maps?q=Thane,Maharashtra,India&amp;output=embed"
-              loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-          </figure>
-        </section>
-
-      </main>
-
-      <footer class="footer">
-        <p>© <span data-year>2026</span> Suraj Singh · Thane, India</p>
-      </footer>
-
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></g></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></g></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 3v18h18M7 15l4-4 3 3 6-6"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4-4"/></g></symbol>
+    <symbol id="i-dash" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="3" width="8" height="10" rx="2"/><rect x="13" y="3" width="8" height="6" rx="2"/><rect x="13" y="11" width="8" height="10" rx="2"/><rect x="3" y="15" width="8" height="6" rx="2"/></g></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/></g></symbol>
+    <symbol id="i-bot" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="5" y="7" width="14" height="12" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9.5 16h5"/></g></symbol>
+    <symbol id="i-table" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M9 4v16"/></g></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="m8 8-4 4 4 4m8-8 4 4-4 4m-5 3 2-14"/></symbol>
+    <symbol id="i-db" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></g></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></g></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3 6a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+    <symbol id="i-rec" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="13" rx="2"/><circle cx="12" cy="11.5" r="3" fill="currentColor"/><path d="M8 21h8"/></g></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="m4 20 1-4L16 5l3 3L8 19zM14 7l3 3"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 15l2.5 2.5L16 13"/></g></symbol>
+    <symbol id="i-scrape" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M4 12h10M4 18h7"/><circle cx="17" cy="16" r="3"/><path d="m19.2 18.2 2 2"/></g></symbol>
+  </defs>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#home"><b>SS</b>Suraj Singh</a>
+    <nav aria-label="Main">
+      <ul class="menu" id="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#work">Works</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="top-cta">
+      <a class="ibtn" href="https://github.com/suraj944" aria-label="GitHub profile"><svg class="icon"><use href="#i-gh"/></svg></a>
+      <a class="ibtn" href="mailto:surajsingh511921@gmail.com" aria-label="Email Suraj"><svg class="icon"><use href="#i-mail"/></svg></a>
+      <a class="btn sm" href="./assets/Suraj_Singh_Resume.pdf" download aria-label="Download resume"><svg class="icon"><use href="#i-down"/></svg><span>Resume</span></a>
+      <button class="ibtn navt" type="button" aria-controls="menu" aria-expanded="false" aria-label="Open menu" style="background:none;cursor:pointer"><svg class="icon"><use href="#i-menu"/></svg></button>
     </div>
   </div>
+</header>
 
-  <script src="./assets/js/script.js?v=8" defer></script>
+<main id="main">
+<section class="hero" id="home" style="padding:0">
+  <div class="wrap">
+    <div>
+      <h1 class="hello">Hello, I'm <span>Suraj Singh</span></h1>
+      <p class="role">Senior Data Analyst</p>
+      <p class="lead">I build automated reporting systems, MIS dashboards, custom CRMs and AI automation that turn manual, spreadsheet-heavy work into systems that run by themselves.</p>
+      <div class="ctas">
+        <a class="btn" href="#work">View projects</a>
+        <a class="btn ghost" href="#contact">Contact me</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="avatar-slot">
+        <span class="halo" aria-hidden="true"></span>
+        <img src="./assets/images/avatar/sitting.webp" width="299" height="519" alt="3D avatar of Suraj Singh sitting and smiling" fetchpriority="high">
+      </div>
+      <div class="statcard">
+        <dl>
+          <div><dt>Experience</dt><dd>~4 Years</dd></div>
+          <div><dt>Projects</dt><dd>9+</dd></div>
+          <div><dt>Largest team led</dt><dd>80+</dd></div>
+          <div class="avail"><dt>Availability</dt><dd>Available for work</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about-grid">
+    <div class="about-art rv">
+      <div class="avatar-slot"><span class="halo" aria-hidden="true"></span><img class="tall" src="./assets/images/avatar/standing.webp" width="274" height="755" alt="" loading="lazy"></div>
+    </div>
+    <div class="about-card rv">
+      <h2>About me</h2>
+      <p>Senior Data Analyst with nearly 4 years of experience building automated reporting systems, MIS dashboards and custom CRMs, from small businesses to Pan-India operations for TATA Capital.</p>
+      <p>I've led MIS teams of 40 and 80+ people. I help businesses run better through reliable reporting, dashboard development, data automation and business intelligence.</p>
+      <div class="facts">
+        <div><b>~4 yrs</b><span>MIS &amp; automation</span></div>
+        <div><b>80+</b><span>largest team led</span></div>
+        <div><b>Pan-India</b><span>TATA Capital MIS</span></div>
+      </div>
+      <a class="btn sm ghost" href="#experience">See my experience <svg class="icon"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<section class="stack" id="skills">
+  <div class="wrap">
+    <h2>My tech stack</h2>
+    <p class="sub">Tools I use every day for reporting, automation and apps</p>
+    <ul class="tools" style="list-style:none;margin:0;padding:0">
+      <li class="tool rv"><span class="ic"><svg class="icon"><use href="#i-table"/></svg></span><b>Advanced Excel</b><span>Formulas, Power Query, pivots</span></li>
+      <li class="tool rv"><span class="ic"><svg class="icon"><use href="#i-bolt"/></svg></span><b>Excel VBA</b><span>Macros and report automation</span></li>
+      <li class="tool rv"><span class="ic"><svg class="icon"><use href="#i-dash"/></svg></span><b>Power BI</b><span>Interactive dashboards</span></li>
+      <li class="tool rv"><span class="ic"><svg class="icon"><use href="#i-code"/></svg></span><b>Python</b><span>Pandas, Selenium, BeautifulSoup</span></li>
+      <li class="tool rv"><span class="ic"><svg class="icon"><use href="#i-db"/></svg></span><b>SQL</b><span>Queries and data models</span></li>
+      <li class="tool rv"><span class="ic"><svg class="icon"><use href="#i-globe"/></svg></span><b>Apps Script &amp; JS</b><span>Google Sheets, CRMs, websites</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="services" class="alt">
+  <div class="wrap">
+    <div class="sec-head"><div><h2>What I do</h2><p>I can automate any type of business report, for any size of company. I build the system once, and it runs on its own.</p></div></div>
+    <div class="grid3">
+      <article class="svc rv"><span class="ic"><svg class="icon"><use href="#i-chart"/></svg></span><h3>MIS reporting</h3><p>Daily, weekly and monthly reports and KPI packs, built and delivered on schedule with zero manual work.</p></article>
+      <article class="svc rv"><span class="ic"><svg class="icon"><use href="#i-search"/></svg></span><h3>Data analysis</h3><p>Analysing complex datasets to extract meaningful insights and support decisions.</p></article>
+      <article class="svc rv"><span class="ic"><svg class="icon"><use href="#i-dash"/></svg></span><h3>Dashboard development</h3><p>Power BI, Tableau and Excel dashboards for clear, at-a-glance visibility.</p></article>
+      <article class="svc rv"><span class="ic"><svg class="icon"><use href="#i-bolt"/></svg></span><h3>Data automation</h3><p>Excel VBA, Python, SQL and Apps Script automation for speed and accuracy.</p></article>
+      <article class="svc rv"><span class="ic"><svg class="icon"><use href="#i-users"/></svg></span><h3>CRMs &amp; websites</h3><p>Custom CRMs for leads, staff and attendance, plus business websites with lead-capture forms.</p></article>
+      <article class="svc rv"><span class="ic"><svg class="icon"><use href="#i-bot"/></svg></span><h3>AI automation</h3><p>AI chatbots, document reading into sheets, instant lead follow-ups and AI report summaries.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head"><div><h2>Experience</h2><p>Nearly 4 years in MIS, reporting and automation.</p></div></div>
+    <ol class="timeline">
+      <li class="job rv"><div><div class="when">2026 – Present</div><span class="tag">Current</span></div><div><h3>Data Analyst</h3><p class="org">Chauhan Enterprise</p><ul><li>Leading the MIS function and managing a team of 80+ employees across multiple reporting functions.</li><li>Automating daily, weekly and monthly MIS reports using Advanced Excel, VBA, SQL and Python.</li><li>Dashboards and KPI reports for senior management covering attendance, productivity, inventory, finance and operations.</li></ul></div></li>
+      <li class="job rv"><div><div class="when">2026 – Present</div><span class="tag">Freelance</span></div><div><h3>Freelance Data Automation &amp; MIS Specialist</h3><p class="org">Independent</p><ul><li>Built a website, staff CRM, team attendance tracker and fully automated reporting system for SN Financial Services.</li><li>Built a recurring task automation system for Allo Innoware in Google Sheets and Apps Script, with SLA-based email escalation.</li><li>Web scraping tools for Amazon and other platforms, cutting manual data entry by over 90%.</li></ul></div></li>
+      <li class="job rv"><div><div class="when">2024 – 2025</div></div><div><h3>Senior MIS Analyst &amp; Developer</h3><p class="org">Elite Brand Hub, Reay Road, Mumbai</p><ul><li>Managed an MIS team of 20 members, allocating work and ensuring on-time report delivery.</li><li>Automated inventory, attendance, daily financial, appointment tracking and financial summary reports with VBA, Python and Advanced Excel.</li><li>Built automated dashboards for business monitoring and management reporting.</li></ul></div></li>
+      <li class="job rv"><div><div class="when">2022 – 2024</div></div><div><h3>MIS Executive</h3><p class="org">Conneqt Business Solutions Ltd., Thane</p><ul><li>Managed Pan-India TATA Capital MIS operations across South, North, East and West regions.</li><li>Led and coordinated an MIS team of 40 members.</li><li>Built automated hourly disbursement reports, giving leadership near real-time visibility.</li></ul></div></li>
+    </ol>
+    <div class="resume-cta"><a class="btn" href="./assets/Suraj_Singh_Resume.pdf" download><svg class="icon"><use href="#i-down"/></svg>Download full resume</a></div>
+  </div>
+</section>
+
+<section id="work" class="alt">
+  <div class="wrap">
+    <div class="sec-head"><img class="pointer" src="./assets/images/avatar/pointing.webp" width="248" height="254" alt="" loading="lazy"><div style="flex:1"><h2>My work</h2><p>Client projects, enterprise reporting and tools I've built.</p></div><a class="btn sm ghost" href="https://github.com/suraj944">See all on GitHub <svg class="icon"><use href="#i-arrow"/></svg></a></div>
+    <div class="works">
+      <article class="work rv">
+        <div class="thumb"><img src="./assets/images/projects/sn-website.jpg" alt="SN Financial Services website" loading="lazy"></div>
+        <div class="body"><span class="kind">Live client project</span><h3>SN Financial Services: website, CRM &amp; reporting</h3><p>Client website with EMI calculator, lead capture, a staff CRM from enquiry to disbursement and fully automated reports.</p><div class="chips"><span>Website</span><span>CRM</span><span>Report automation</span></div>
+        <div class="links"><a class="btn sm" href="https://snfinancialservices.com/">Live website</a><a class="btn sm ghost" href="https://snfinancialservices.com/crm/">Staff CRM</a></div></div>
+      </article>
+      <article class="work rv">
+        <div class="thumb"><img src="./assets/images/projects/tasks-dashboard.jpg" alt="Recurring task automation dashboard" loading="lazy"></div>
+        <div class="body"><span class="kind">Automation</span><h3>Recurring Task Automation System</h3><p>For Allo Innoware: recurring tasks, a live manager dashboard and SLA-based email escalation, all in Google Sheets.</p><div class="chips"><span>Google Sheets</span><span>Apps Script</span><span>Email automation</span></div>
+        <div class="links"><a class="btn sm" href="https://docs.google.com/spreadsheets/d/17BFN8pJVk5_DCmDaLReqRPeHNGCqUe9eaZAt9MIA4Ck/edit?usp=sharing">Open sheet</a><a class="btn sm ghost" href="./assets/projects/tasks/Allo_Innoware_POC.docx">Report</a></div></div>
+      </article>
+      <article class="work rv">
+        <div class="thumb"><img src="./assets/images/projects/sales-dashboard.jpg" alt="Advanced sales analytics dashboard" loading="lazy"></div>
+        <div class="body"><span class="kind">Dashboard</span><h3>Advanced Sales Analytics Dashboard</h3><p>Executive dashboard on 2,400 orders with five filters, KPI cards and category, region and monthly breakdowns.</p><div class="chips"><span>Excel</span><span>SUMIFS</span><span>Charts</span></div>
+        <div class="links"><a class="btn sm" href="./assets/projects/sales/Advanced_Sales_Analytics_Dashboard.xlsx">Workbook</a><a class="btn sm ghost" href="./assets/projects/sales/Advanced_Sales_Analytics_User_Manual.pdf">Manual</a></div></div>
+      </article>
+      <article class="work rv">
+        <div class="thumb"><img src="./assets/images/projects/finance-dashboard.jpg" alt="Finance sales dashboard" loading="lazy"></div>
+        <div class="body"><span class="kind">Dashboard</span><h3>Finance Sales Dashboard</h3><p>Pivot-based analysis of 794 orders answering seven business questions on trends, ticket sizes, products and regions.</p><div class="chips"><span>Pivot tables</span><span>Slicers</span></div>
+        <div class="links"><a class="btn sm" href="./assets/projects/finance/Finance_Report.xlsx">Workbook</a></div></div>
+      </article>
+      <article class="work rv">
+        <div class="thumb ph"><svg class="icon"><use href="#i-chart"/></svg></div>
+        <div class="body"><span class="kind">Enterprise</span><h3>Pan-India Hourly Disbursement Reporting</h3><p>Hourly disbursement reports across four regions for TATA Capital, moving leadership from end-of-day to hourly visibility.</p><div class="chips"><span>Excel</span><span>VBA</span><span>MIS</span></div></div>
+      </article>
+      <article class="work rv">
+        <div class="thumb ph"><svg class="icon"><use href="#i-cal"/></svg></div>
+        <div class="body"><span class="kind">CRM</span><h3>Team Attendance CRM</h3><p>Check-in/out, leaves, late marks and automated daily to monthly team reports, proven with teams of 80+.</p><div class="chips"><span>CRM</span><span>Attendance</span><span>Excel / PDF</span></div></div>
+      </article>
+      <article class="work rv">
+        <div class="thumb ph"><svg class="icon"><use href="#i-scrape"/></svg></div>
+        <div class="body"><span class="kind">Python</span><h3>E-commerce Data Scraping</h3><p>Python tools that pull product and pricing data from Amazon and other sites into Excel, cutting manual entry by over 90%.</p><div class="chips"><span>Python</span><span>Selenium</span><span>Pandas</span></div></div>
+      </article>
+      <article class="work rv">
+        <div class="thumb ph"><svg class="icon"><use href="#i-rec"/></svg></div>
+        <div class="body"><span class="kind">Windows app</span><h3>ScreenCast Pro</h3><p>Full HD to 4K screen recorder with system audio, mic, webcam overlay, hotkeys and crash-safe saving.</p><div class="chips"><span>Electron</span><span>JavaScript</span></div>
+        <div class="links"><a class="btn sm" href="https://github.com/suraj944/ScreenCast-Pro/releases/latest/download/ScreenCast-Pro-Setup-1.0.0.exe">Download</a><a class="btn sm ghost" href="./assets/projects/screencast/screen-recorder.html">Try online</a></div></div>
+      </article>
+      <article class="work rv">
+        <div class="thumb ph"><svg class="icon"><use href="#i-pen"/></svg></div>
+        <div class="body"><span class="kind">Windows app</span><h3>ScreenDraw</h3><p>Draw anywhere on screen and save screenshots with your drawings in one click. No installation needed.</p><div class="chips"><span>C#</span><span>WinForms</span></div>
+        <div class="links"><a class="btn sm" href="./assets/projects/screendraw/ScreenDraw.zip">Download (.zip)</a></div></div>
+      </article>
+    </div>
+    <div class="repos">
+      <h3>On GitHub</h3>
+      <p class="note">Loaded live from <a href="https://github.com/suraj944">github.com/suraj944</a>, so new repositories appear here automatically.</p>
+      <ul class="repo-list" data-repos><li>Loading repositories…</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="grow">
+  <div class="wrap">
+    <div class="panel rv">
+      <div>
+        <h2>Let's automate your reports together</h2>
+        <p>I help businesses save hours every day with clean reporting, dashboards, CRMs and smart automation.</p>
+        <a class="btn" href="#contact">Start a project <svg class="icon"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="avatar-slot"><span class="halo" aria-hidden="true"></span><img src="./assets/images/avatar/desk.webp" width="357" height="412" alt="" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="education">
+  <div class="wrap">
+    <div class="sec-head"><div><h2>Education &amp; skills</h2></div></div>
+    <div class="edu">
+      <article class="svc rv"><span class="ic"><svg class="icon"><use href="#i-folder"/></svg></span><h3>Education</h3><ul><li><b>Bachelor of Computer Applications (BCA)</b><span>Sahyog College, Thane · 2020 – 2023</span></li></ul></article>
+      <article class="svc rv"><span class="ic"><svg class="icon"><use href="#i-code"/></svg></span><h3>Certifications</h3><ul><li><b>eJPTv2, eLearnSecurity</b><span>Jul 2024</span></li><li><b>Certified Jr Penetration Tester</b><span>TryHackMe · Jun 2024</span></li><li><b>Certified Offensive Security</b><span>TryHackMe · May 2023</span></li></ul></article>
+      <article class="svc rv"><span class="ic"><svg class="icon"><use href="#i-chart"/></svg></span><h3>Skills</h3><div class="bars">
+        <div class="bar"><span>Advanced Excel<b>90%</b></span><i style="--v:90%"></i></div>
+        <div class="bar"><span>Python &amp; SQL<b>85%</b></span><i style="--v:85%"></i></div>
+        <div class="bar"><span>Power BI<b>80%</b></span><i style="--v:80%"></i></div>
+        <div class="bar"><span>CRM &amp; web development<b>80%</b></span><i style="--v:80%"></i></div>
+        <div class="bar"><span>Web app security<b>75%</b></span><i style="--v:75%"></i></div>
+      </div><p style="margin-top:14px">Languages: English, Hindi, Marathi</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head" style="justify-content:center;text-align:center"><div><h2>Contact me</h2><p>Have a reporting, dashboard or automation project in mind? Send a message and I'll get back to you by email.</p></div></div>
+    <div class="contact-grid">
+      <form class="form rv" action="https://formsubmit.co/surajsingh511921@gmail.com" method="POST">
+        <h3>Send a message</h3>
+        <input type="hidden" name="_subject" value="New message from portfolio">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+        <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" required autocomplete="name"></div>
+        <div class="field"><label for="f-email">Your email</label><input id="f-email" type="email" name="email" required autocomplete="email"></div>
+        <div class="field"><label for="f-msg">Your message</label><textarea id="f-msg" name="message" rows="5" required></textarea></div>
+        <button class="btn" type="submit">Send message</button>
+      </form>
+      <div>
+        <div class="contact-side rv">
+          <span class="blob" aria-hidden="true"></span>
+          <span class="hi" aria-hidden="true">Hi!</span>
+          <div class="avatar-slot"><img class="cut" src="./assets/images/avatar/wave.webp" width="265" height="430" alt="" loading="lazy"></div>
+        </div>
+        <div class="clinks">
+          <a href="mailto:surajsingh511921@gmail.com"><span class="ic"><svg class="icon"><use href="#i-mail"/></svg></span>surajsingh511921@gmail.com</a>
+          <a href="tel:+917433866286"><span class="ic"><svg class="icon"><use href="#i-phone"/></svg></span>+91 74338 66286</a>
+          <a href="https://github.com/suraj944"><span class="ic"><svg class="icon"><use href="#i-gh"/></svg></span>github.com/suraj944</a>
+          <a href="https://www.google.com/maps/search/Thane,+Maharashtra"><span class="ic"><svg class="icon"><use href="#i-pin"/></svg></span>Thane, Maharashtra, India</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Suraj Singh · Thane, India</span><a href="#home">Back to top ↑</a></div></footer>
+
+<script src="./assets/js/script.js?v=9"></script>
 </body>
-
 </html>
