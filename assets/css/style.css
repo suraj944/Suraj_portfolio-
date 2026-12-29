@@ -185,9 +185,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 footer a{color:#dfe5ff}
 
 /* reveal */
-.rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
-.rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.btn,.svc,.work,.tool{transition:none}}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}.btn,.svc,.work,.tool{transition:none}}
 
 /* responsive */
 @media(max-width:1080px){.hero-art{flex-direction:column;gap:16px}.hero-art>.avatar-slot img{max-height:380px}.statcard{flex:none;width:100%;max-width:340px}.tools{grid-template-columns:repeat(3,minmax(0,1fr))}.works,.grid3,.edu{grid-template-columns:repeat(2,minmax(0,1fr))}}

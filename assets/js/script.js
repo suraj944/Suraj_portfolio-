@@ -61,21 +61,24 @@ document.querySelectorAll('[data-slides]').forEach((box) => {
   setInterval(() => { if (!paused && !document.hidden) go(i + 1); }, 3000);
 });
 
-/* Contact form: open WhatsApp with the message ready to send */
+/* Contact form: opens WhatsApp with the message ready to send.
+   The form itself posts to WhatsApp, so it works even without JavaScript;
+   the script only adds the name and email to the message. */
 (function () {
-  const form = document.querySelector('form.form');
+  const form = document.getElementById('wa-form');
   if (!form) return;
   const status = form.querySelector('.form-status');
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    if (form._honey && form._honey.value) return;
-    const name = form.name.value.trim(), email = form.email.value.trim(), msg = form.message.value.trim();
-    const text = 'Hi Suraj, I came from your portfolio.\n\nName: ' + name + '\nEmail: ' + email + '\n\n' + msg;
-    const url = 'https://wa.me/917433866286?text=' + encodeURIComponent(text);
-    const w = window.open(url, '_blank');
-    if (w) { try { w.opener = null; } catch (x) {} } else { location.href = url; }
+  const msg = document.getElementById('f-msg');
+  form.addEventListener('submit', () => {
+    const name = document.getElementById('f-name').value.trim();
+    const email = document.getElementById('f-email').value.trim();
+    const text = 'Hi Suraj, I came from your portfolio.\n\nName: ' + name + '\nEmail: ' + email + '\n\n' + msg.value.trim();
+    let hidden = form.querySelector('input[name="text"]');
+    if (!hidden) { hidden = document.createElement('input'); hidden.type = 'hidden'; form.appendChild(hidden); }
+    hidden.name = 'text'; hidden.value = text;
+    msg.removeAttribute('name');
     status.className = 'form-status ok';
     status.textContent = 'Opening WhatsApp… just press Send there.';
-    form.reset();
+    setTimeout(() => { form.reset(); msg.name = 'text'; hidden.remove(); }, 500);
   });
 })();

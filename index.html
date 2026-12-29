@@ -5,11 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Suraj Singh · Senior Data Analyst & Automation Specialist</title>
 <meta name="description" content="Suraj Singh, Senior Data Analyst in Thane, India. MIS reporting, dashboards, data automation, custom CRMs and AI automation.">
+<script>document.documentElement.classList.add('js')</script>
 <link rel="icon" href="./assets/images/logo.ico" type="image/x-icon">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./assets/css/style.css?v=12">
+<link rel="stylesheet" href="./assets/css/style.css?v=13">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -247,16 +248,12 @@
   <div class="wrap">
     <div class="sec-head" style="justify-content:center;text-align:center"><div><h2>Contact me</h2><p>Have a reporting, dashboard or automation project in mind? Send a message and it opens straight in WhatsApp.</p></div></div>
     <div class="contact-grid">
-      <form class="form rv" action="https://formsubmit.co/0af4e11c924f86c549401910d6b35e5f" method="POST">
+      <form class="form rv" id="wa-form" action="https://api.whatsapp.com/send" method="get" target="_blank">
         <h3>Send a message</h3>
-        <input type="hidden" name="_subject" value="New message from portfolio">
-        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-        <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" required autocomplete="name"></div>
-        <div class="field"><label for="f-email">Your email</label><input id="f-email" type="email" name="email" required autocomplete="email"></div>
-        <div class="field"><label for="f-msg">Your message</label><textarea id="f-msg" name="message" rows="5" required></textarea></div>
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="hidden" name="_next" value="https://suraj944.github.io/Suraj_portfolio-/?sent=1#contact">
+        <input type="hidden" name="phone" value="917433866286">
+        <div class="field"><label for="f-name">Your name</label><input id="f-name" required autocomplete="name"></div>
+        <div class="field"><label for="f-email">Your email</label><input id="f-email" type="email" required autocomplete="email"></div>
+        <div class="field"><label for="f-msg">Your message</label><textarea id="f-msg" name="text" rows="5" required></textarea></div>
         <button class="btn" type="submit">Send on WhatsApp</button>
         <p class="form-status" role="status" aria-live="polite"></p>
       </form>
@@ -280,6 +277,6 @@
 
 <footer><div class="wrap"><span>© 2026 Suraj Singh · Thane, India</span><a href="#home">Back to top ↑</a></div></footer>
 
-<script src="./assets/js/script.js?v=14"></script>
+<script src="./assets/js/script.js?v=15"></script>
 </body>
 </html>
