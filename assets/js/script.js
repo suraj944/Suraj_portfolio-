@@ -47,3 +47,37 @@
     })
     .catch(fail);
 })();
+
+/* Auto slideshow in project thumbnails */
+document.querySelectorAll('[data-slides]').forEach((box) => {
+  const track = box.querySelector('.slide-track');
+  const dots = box.querySelectorAll('.slide-dots i');
+  const n = track.children.length;
+  let i = 0, paused = false;
+  const go = (k) => { i = (k + n) % n; track.style.transform = 'translateX(' + (-100 * i) + '%)'; dots.forEach((d, x) => d.classList.toggle('on', x === i)); };
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  box.addEventListener('mouseenter', () => { paused = true; });
+  box.addEventListener('mouseleave', () => { paused = false; });
+  setInterval(() => { if (!paused && !document.hidden) go(i + 1); }, 3000);
+});
+
+/* Contact form: send without leaving the page */
+(function () {
+  const form = document.querySelector('form.form');
+  if (!form) return;
+  const status = form.querySelector('.form-status');
+  const btn = form.querySelector('button[type="submit"]');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (form._honey && form._honey.value) return;
+    btn.disabled = true; btn.textContent = 'Sending…'; status.className = 'form-status'; status.textContent = '';
+    try {
+      const res = await fetch(form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || data.success === 'false' || data.success === false) throw new Error(data.message || 'Failed');
+      form.reset(); status.className = 'form-status ok'; status.textContent = 'Thank you! Your message has been sent. I\'ll reply by email soon.';
+    } catch (err) {
+      status.className = 'form-status err'; status.innerHTML = 'Sorry, the message could not be sent. Please email <a href="mailto:surajsingh511921@gmail.com">surajsingh511921@gmail.com</a> or WhatsApp <a href="https://wa.me/917433866286">+91 74338 66286</a>.';
+    } finally { btn.disabled = false; btn.textContent = 'Send message'; }
+  });
+})();
